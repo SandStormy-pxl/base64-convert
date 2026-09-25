@@ -1,5 +1,5 @@
-import { render } from 'preact'
-import './index.css'
-import App from './App.tsx'
+import { render } from 'preact';
+import App from './App';
+import './index.css';
 
-render(<App className="h-screen w-screen"/>, document.getElementById('app')!)
+render(<App />, document.getElementById('app')!);
